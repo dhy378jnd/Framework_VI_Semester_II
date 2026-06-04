@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "ExportModule/1.0.0": {
+        "dependencies": {
+          "ModuleContract": "1.0.0",
+          "ReportingModule": "1.0.0"
+        },
+        "runtime": {
+          "ExportModule.dll": {}
+        }
+      },
+      "ModuleContract/1.0.0": {
+        "runtime": {
+          "ModuleContract.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "ReportingModule/1.0.0": {
+        "dependencies": {
+          "ModuleContract": "1.0.0"
+        },
+        "runtime": {
+          "ReportingModule.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ExportModule/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ModuleContract/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ReportingModule/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

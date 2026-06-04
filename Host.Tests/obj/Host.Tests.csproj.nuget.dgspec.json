@@ -1,0 +1,430 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Host.Tests\\Host.Tests.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Host.Tests\\Host.Tests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Host.Tests\\Host.Tests.csproj",
+        "projectName": "Host.Tests",
+        "projectPath": "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Host.Tests\\Host.Tests.csproj",
+        "packagesPath": "C:\\Users\\dorul\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Host.Tests\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\dorul\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Host\\Host.csproj": {
+                "projectPath": "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Host\\Host.csproj"
+              },
+              "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\ModuleContract\\ModuleContract.csproj": {
+                "projectPath": "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\ModuleContract\\ModuleContract.csproj"
+              },
+              "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Modules\\ExportModule\\ExportModule.csproj": {
+                "projectPath": "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Modules\\ExportModule\\ExportModule.csproj"
+              },
+              "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Modules\\ReportingModule\\ReportingModule.csproj": {
+                "projectPath": "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Modules\\ReportingModule\\ReportingModule.csproj"
+              },
+              "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Modules\\ValidationModule\\ValidationModule.csproj": {
+                "projectPath": "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Modules\\ValidationModule\\ValidationModule.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[17.11.1, )"
+            },
+            "coverlet.collector": {
+              "target": "Package",
+              "version": "[6.0.2, )"
+            },
+            "xunit": {
+              "target": "Package",
+              "version": "[2.9.2, )"
+            },
+            "xunit.runner.visualstudio": {
+              "target": "Package",
+              "version": "[2.8.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Host\\Host.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Host\\Host.csproj",
+        "projectName": "Host",
+        "projectPath": "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Host\\Host.csproj",
+        "packagesPath": "C:\\Users\\dorul\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Host\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\dorul\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\ModuleContract\\ModuleContract.csproj": {
+                "projectPath": "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\ModuleContract\\ModuleContract.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\ModuleContract\\ModuleContract.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\ModuleContract\\ModuleContract.csproj",
+        "projectName": "ModuleContract",
+        "projectPath": "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\ModuleContract\\ModuleContract.csproj",
+        "packagesPath": "C:\\Users\\dorul\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\ModuleContract\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\dorul\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Modules\\ExportModule\\ExportModule.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Modules\\ExportModule\\ExportModule.csproj",
+        "projectName": "ExportModule",
+        "projectPath": "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Modules\\ExportModule\\ExportModule.csproj",
+        "packagesPath": "C:\\Users\\dorul\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Modules\\ExportModule\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\dorul\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\ModuleContract\\ModuleContract.csproj": {
+                "projectPath": "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\ModuleContract\\ModuleContract.csproj"
+              },
+              "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Modules\\ReportingModule\\ReportingModule.csproj": {
+                "projectPath": "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Modules\\ReportingModule\\ReportingModule.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Modules\\ReportingModule\\ReportingModule.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Modules\\ReportingModule\\ReportingModule.csproj",
+        "projectName": "ReportingModule",
+        "projectPath": "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Modules\\ReportingModule\\ReportingModule.csproj",
+        "packagesPath": "C:\\Users\\dorul\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Modules\\ReportingModule\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\dorul\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\ModuleContract\\ModuleContract.csproj": {
+                "projectPath": "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\ModuleContract\\ModuleContract.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Modules\\ValidationModule\\ValidationModule.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Modules\\ValidationModule\\ValidationModule.csproj",
+        "projectName": "ValidationModule",
+        "projectPath": "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Modules\\ValidationModule\\ValidationModule.csproj",
+        "packagesPath": "C:\\Users\\dorul\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\Modules\\ValidationModule\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\dorul\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\ModuleContract\\ModuleContract.csproj": {
+                "projectPath": "C:\\Users\\dorul\\OneDrive\\Рабочий стол\\Фуллстек\\Фреймворки\\ПР_2\\Prac2-sem5\\Task2Framework\\ModuleContract\\ModuleContract.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

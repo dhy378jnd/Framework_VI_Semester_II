@@ -1,0 +1,15 @@
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/CyclicBModule/bin/Debug/net9.0/CyclicBModule.deps.json
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/CyclicBModule/bin/Debug/net9.0/CyclicBModule.dll
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/CyclicBModule/bin/Debug/net9.0/CyclicBModule.pdb
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/CyclicBModule/bin/Debug/net9.0/ModuleContract.dll
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/CyclicBModule/bin/Debug/net9.0/ModuleContract.pdb
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/CyclicBModule/obj/Debug/net9.0/CyclicBModule.csproj.AssemblyReference.cache
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/CyclicBModule/obj/Debug/net9.0/CyclicBModule.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/CyclicBModule/obj/Debug/net9.0/CyclicBModule.AssemblyInfoInputs.cache
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/CyclicBModule/obj/Debug/net9.0/CyclicBModule.AssemblyInfo.cs
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/CyclicBModule/obj/Debug/net9.0/CyclicBModule.csproj.CoreCompileInputs.cache
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/CyclicBModule/obj/Debug/net9.0/CyclicBM.10FD26F0.Up2Date
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/CyclicBModule/obj/Debug/net9.0/CyclicBModule.dll
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/CyclicBModule/obj/Debug/net9.0/refint/CyclicBModule.dll
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/CyclicBModule/obj/Debug/net9.0/CyclicBModule.pdb
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/CyclicBModule/obj/Debug/net9.0/ref/CyclicBModule.dll

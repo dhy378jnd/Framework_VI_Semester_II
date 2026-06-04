@@ -1,0 +1,11 @@
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/ModuleContract/bin/Debug/net9.0/ModuleContract.deps.json
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/ModuleContract/bin/Debug/net9.0/ModuleContract.dll
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/ModuleContract/bin/Debug/net9.0/ModuleContract.pdb
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/ModuleContract/obj/Debug/net9.0/ModuleContract.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/ModuleContract/obj/Debug/net9.0/ModuleContract.AssemblyInfoInputs.cache
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/ModuleContract/obj/Debug/net9.0/ModuleContract.AssemblyInfo.cs
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/ModuleContract/obj/Debug/net9.0/ModuleContract.csproj.CoreCompileInputs.cache
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/ModuleContract/obj/Debug/net9.0/ModuleContract.dll
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/ModuleContract/obj/Debug/net9.0/refint/ModuleContract.dll
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/ModuleContract/obj/Debug/net9.0/ModuleContract.pdb
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/ModuleContract/obj/Debug/net9.0/ref/ModuleContract.dll

@@ -1,0 +1,17 @@
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ExportModule/bin/Debug/net9.0/ExportModule.deps.json
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ExportModule/bin/Debug/net9.0/ExportModule.dll
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ExportModule/bin/Debug/net9.0/ExportModule.pdb
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ExportModule/bin/Debug/net9.0/ModuleContract.dll
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ExportModule/bin/Debug/net9.0/ReportingModule.dll
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ExportModule/bin/Debug/net9.0/ModuleContract.pdb
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ExportModule/bin/Debug/net9.0/ReportingModule.pdb
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ExportModule/obj/Debug/net9.0/ExportModule.csproj.AssemblyReference.cache
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ExportModule/obj/Debug/net9.0/ExportModule.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ExportModule/obj/Debug/net9.0/ExportModule.AssemblyInfoInputs.cache
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ExportModule/obj/Debug/net9.0/ExportModule.AssemblyInfo.cs
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ExportModule/obj/Debug/net9.0/ExportModule.csproj.CoreCompileInputs.cache
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ExportModule/obj/Debug/net9.0/ExportMo.18CD4826.Up2Date
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ExportModule/obj/Debug/net9.0/ExportModule.dll
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ExportModule/obj/Debug/net9.0/refint/ExportModule.dll
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ExportModule/obj/Debug/net9.0/ExportModule.pdb
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ExportModule/obj/Debug/net9.0/ref/ExportModule.dll

@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <ProjectReference Include="..\ModuleContract\ModuleContract.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <BuildPlugins>true</BuildPlugins>
+  </PropertyGroup>
+
+  <Target Name="BuildAndCopyModules" BeforeTargets="Build" Condition="'$(BuildPlugins)' != 'false'">
+    <PropertyGroup>
+      <ModulesDir>$(ProjectDir)plugins</ModulesDir>
+      <ModulesConfiguration>$(Configuration)</ModulesConfiguration>
+      <ModulesTf>net9.0</ModulesTf>
+      <RepoRoot>$(MSBuildProjectDirectory)/..</RepoRoot>
+    </PropertyGroup>
+
+    <MakeDir Directories="$(ModulesDir)" />
+
+    <Exec Command="dotnet build &quot;$(RepoRoot)/Modules/ReportingModule/ReportingModule.csproj&quot; -c $(ModulesConfiguration) -v minimal -m:1 -nr:false" />
+    <Exec Command="dotnet build &quot;$(RepoRoot)/Modules/ValidationModule/ValidationModule.csproj&quot; -c $(ModulesConfiguration) -v minimal -m:1 -nr:false" />
+    <Exec Command="dotnet build &quot;$(RepoRoot)/Modules/ExportModule/ExportModule.csproj&quot; -c $(ModulesConfiguration) -v minimal -m:1 -nr:false" />
+    <Exec Command="dotnet build &quot;$(RepoRoot)/Modules/CyclicAModule/CyclicAModule.csproj&quot; -c $(ModulesConfiguration) -v minimal -m:1 -nr:false" />
+    <Exec Command="dotnet build &quot;$(RepoRoot)/Modules/CyclicBModule/CyclicBModule.csproj&quot; -c $(ModulesConfiguration) -v minimal -m:1 -nr:false" />
+
+    <ItemGroup>
+      <ModuleDll Include="$(RepoRoot)/Modules/ReportingModule/bin/$(ModulesConfiguration)/$(ModulesTf)/ReportingModule.dll" />
+      <ModuleDll Include="$(RepoRoot)/Modules/ValidationModule/bin/$(ModulesConfiguration)/$(ModulesTf)/ValidationModule.dll" />
+      <ModuleDll Include="$(RepoRoot)/Modules/ExportModule/bin/$(ModulesConfiguration)/$(ModulesTf)/ExportModule.dll" />
+      <ModuleDll Include="$(RepoRoot)/Modules/CyclicAModule/bin/$(ModulesConfiguration)/$(ModulesTf)/CyclicAModule.dll" />
+      <ModuleDll Include="$(RepoRoot)/Modules/CyclicBModule/bin/$(ModulesConfiguration)/$(ModulesTf)/CyclicBModule.dll" />
+    </ItemGroup>
+
+    <Copy SourceFiles="@(ModuleDll)" DestinationFolder="$(ModulesDir)" SkipUnchangedFiles="true" />
+  </Target>
+
+</Project>

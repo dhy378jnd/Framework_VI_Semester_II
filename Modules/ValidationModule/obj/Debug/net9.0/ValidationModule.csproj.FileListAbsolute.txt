@@ -1,0 +1,15 @@
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ValidationModule/bin/Debug/net9.0/ValidationModule.deps.json
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ValidationModule/bin/Debug/net9.0/ValidationModule.dll
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ValidationModule/bin/Debug/net9.0/ValidationModule.pdb
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ValidationModule/bin/Debug/net9.0/ModuleContract.dll
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ValidationModule/bin/Debug/net9.0/ModuleContract.pdb
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ValidationModule/obj/Debug/net9.0/ValidationModule.csproj.AssemblyReference.cache
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ValidationModule/obj/Debug/net9.0/ValidationModule.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ValidationModule/obj/Debug/net9.0/ValidationModule.AssemblyInfoInputs.cache
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ValidationModule/obj/Debug/net9.0/ValidationModule.AssemblyInfo.cs
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ValidationModule/obj/Debug/net9.0/ValidationModule.csproj.CoreCompileInputs.cache
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ValidationModule/obj/Debug/net9.0/Validati.1605214E.Up2Date
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ValidationModule/obj/Debug/net9.0/ValidationModule.dll
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ValidationModule/obj/Debug/net9.0/refint/ValidationModule.dll
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ValidationModule/obj/Debug/net9.0/ValidationModule.pdb
+/Users/vanyarudakov/Desktop/👨‍🎓/Третий Курс/Фреймворк/Prac2-sem5/Task2Framework/Modules/ValidationModule/obj/Debug/net9.0/ref/ValidationModule.dll
